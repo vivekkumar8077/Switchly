@@ -34,7 +34,6 @@ public class FlagService {
                 project.getId(),
                 key,
                 name,
-                description,
                 false
         );
         return flagRepository.save(flag);
